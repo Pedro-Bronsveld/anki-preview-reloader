@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
       - name: Build add-on file
         run: python build.py -v $GITHUB_REF_NAME
       - name: Upload add-on file to release
