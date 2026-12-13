@@ -94,7 +94,6 @@ if __name__ == "__main__":
     )
 
     arg_parser.add_argument("-c", "--clean",
-        type=bool,
         action=argparse.BooleanOptionalAction,
         default=False,
         help="Only clean existing output, don't create new build.",
